@@ -1,4 +1,3 @@
-Welcome to the osu-droid wiki!
 
 [[English] How to use skin.json](https://github.com/Acivev/osu-droid/wiki/%5BEnglish%5D-How-to-use-skin.json)
 
